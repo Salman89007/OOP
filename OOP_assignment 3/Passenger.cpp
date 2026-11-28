@@ -9,8 +9,9 @@ Passenger::Passenger(std::string id, std::string name, std::string number, std::
 void Passenger::showMenu() {
     std::cout << "1. Post ride request\n"
               << "2. View offers\n"
-              << "3. Top up wallet\n"
-              << "4. View wallet\n"
+              << "3. Trip history\n"
+              << "4. Top up wallet\n"
+              << "5. Rate driver\n"
               << "0. Logout\n";
 }
 Passenger::~Passenger(){

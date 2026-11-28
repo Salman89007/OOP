@@ -26,5 +26,6 @@ public:
     virtual std::string getTag() const = 0;
     virtual ~Vehicle() {liveCount--;}
 };
-
+// vehicle.h, after the class, and add #include "..." for the tiers in vehicle.cpp
+Vehicle* createVehicle(const std::string& tag);
 #endif

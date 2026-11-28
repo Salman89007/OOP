@@ -1,0 +1,1 @@
+g++ -std=c++11 main.cpp DriverFlow.cpp PassengerFlow.cpp App.cpp Loaders.cpp Utils.cpp Zone.cpp Distance.cpp Counters.cpp Request.cpp Offer.cpp Trip.cpp FareOutOfBandException.cpp Passenger.cpp Driver.cpp User.cpp Wallet.cpp vehicle.cpp -o rideflow

@@ -5,20 +5,23 @@ int Driver::liveCount = 0;
 
 Driver::Driver(std::string id, std::string name, std::string number, std::string pin,
                double walletBalance, double ratingTotal, int ratingCount,
-               std::string vehicleTag)
+               Vehicle* vehicle, std::string model, std::string plate,
+               std::string status, std::string currentZone)
     : User(id, name, number, pin, walletBalance, ratingTotal, ratingCount),
-      vehicleTag(vehicleTag) {
+      vehicle(vehicle), model(model), plate(plate),
+      status(status), currentZone(currentZone) {
     liveCount++;
 }
 
 Driver::~Driver() {
+    delete vehicle;
     liveCount--;
 }
 
 void Driver::showMenu() {
-    std::cout << "1. View open requests\n"
-              << "2. Make offer / counter\n"
-              << "3. Complete trip\n"
-              << "4. View wallet\n"
+    std::cout << "1. Open requests for my tier\n"
+              << "2. My active trip\n"
+              << "3. Earnings and wallet\n"
+              << "4. Trip history\n"
               << "0. Logout\n";
 }
